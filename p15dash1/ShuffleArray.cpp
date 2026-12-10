@@ -51,6 +51,17 @@ int main() {
 }
 
 
+// Function def
+// Randomize the values and then swap
+void randomize(int arr[], int size) {
+	for (int i = 0; i < size; i++) {
+		int tempVal = arr[i];
+		int tempHold = rand() % size;
+		arr[i] = arr[tempHold];
+		arr[tempHold] = tempVal;
+	}
+}
+
 
 
 
